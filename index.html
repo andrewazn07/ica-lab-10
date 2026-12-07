@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Student 360</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <span class="icon-btn placeholder"></span>
+      <h1>Home</h1>
+      <button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </header>
+
+    <main class="content">
+      <p class="owner">Home page - Team 10 (all members)</p>
+
+      <!-- Greeting: click "Edit" to type your name (home.js) -->
+      <h2 id="greeting">Hi, [Student Name]</h2>
+      <p class="owner">Your week at a glance · <a href="#" id="editName" style="color: var(--blue)">Edit name</a></p>
+      <div id="nameForm" class="card hidden">
+        <label for="nameInput">Your name</label>
+        <input id="nameInput" type="text" placeholder="e.g. Hana">
+        <button class="btn" id="saveName">Save</button>
+        <div id="nameMsg" class="hidden"></div>
+      </div>
+
+      <div class="stats">
+        <a class="stat" href="pages/quiz-reminders.html"><small>Next exam</small><strong>12 December</strong></a>
+        <a class="stat" href="pages/assignment-deadlines.html"><small>Due Soon</small><strong>2 Tasks</strong></a>
+      </div>
+
+      <!-- Search filters the feature tiles while you type -->
+      <label for="search">Find a feature</label>
+      <input id="search" type="text" placeholder="Search features...">
+
+      <div class="tiles" id="tiles">
+        <a class="tile" href="pages/learning-intelligence.html"><span>🧠</span>Learning Intelligence</a>
+        <a class="tile" href="pages/performance-report.html"><span>📊</span>Performance Reports</a>
+        <a class="tile" href="pages/assignment-feedback.html"><span>📝</span>Assignment Feedback</a>
+        <a class="tile" href="pages/wellbeing-check.html"><span>💚</span>Wellbeing Check</a>
+        <a class="tile" href="pages/tutor-support.html"><span>🤝</span>Tutor And Peer Support</a>
+        <a class="tile" href="pages/exam-reminders.html"><span>⏰</span>Exam Reminders</a>
+        <a class="tile" href="pages/study-groups.html"><span>👥</span>Study Groups</a>
+        <a class="tile" href="pages/personalized-learning.html"><span>🎯</span>Personalized Learning</a>
+      </div>
+      <p id="noResults" class="hint hidden">No features found</p>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="index.html" class="active"><span>🏠</span>Home</a>
+      <a href="pages/learning-intelligence.html"><span>📚</span>Courses</a>
+      <a href="pages/personalized-learning.html"><span>📝</span>Study</a>
+      <a href="pages/performance-report.html"><span>👤</span>Account</a>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
